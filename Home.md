@@ -6,4 +6,4 @@
 [TG0](https://github.com/RaphaelIniesta/CodeZillas/wiki/Definição)
 [TG1]()
 [TG2]()
-[TG3]()
+[TG3](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Classes)
