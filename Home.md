@@ -3,7 +3,7 @@
 ## Aqui você verá:
 
 
-TG0
-TG1
-TG2
-TG3
+[TG0](https://github.com/RaphaelIniesta/CodeZillas/wiki/Definição)
+[TG1]()
+[TG2]()
+[TG3]()
