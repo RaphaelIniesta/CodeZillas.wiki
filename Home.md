@@ -1,4 +1,5 @@
-# Bem vindo a wiki do Guarda-Roupa Virtual_{by CodeZillas}
+# Bem vindo a wiki do Guarda-Roupa Virtual
+### by CodeZillas
 
 ## Aqui você verá:
 
