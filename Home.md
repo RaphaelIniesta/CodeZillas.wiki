@@ -3,7 +3,7 @@
 ## Aqui você verá:
 
 
-[TG0](https://github.com/RaphaelIniesta/CodeZillas/wiki/Definição) <br />
-[TG1](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Caso-de-Uso) <br />
-[TG2](https://github.com/RaphaelIniesta/CodeZillas/wiki/Especificações-de-Caso-de-Uso) <br />
-[TG3](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Classes)
+[TG0 - Definição de demanda de desenvolvimentoTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Definição) <br />
+[TG1 - Contexto e Diagrama de Caso de UsoTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Caso-de-Uso) <br />
+[TG2 - Especificação de Caso de UsoTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Especificações-de-Caso-de-Uso) <br />
+[TG3 - Diagrama de Classe de DomínioTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Classes)
