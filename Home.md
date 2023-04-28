@@ -7,3 +7,4 @@
 [TG1 - Contexto e Diagrama de Caso de UsoTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Caso-de-Uso) <br />
 [TG2 - Especificação de Caso de UsoTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Especificações-de-Caso-de-Uso) <br />
 [TG3 - Diagrama de Classe de DomínioTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Classes)
+[TG4 - Diagrama de Sequência InicialTarefa[(https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Sequência-Inicial) <br />
