@@ -9,3 +9,4 @@
 [TG3 - Diagrama de Classe de DomínioTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Classes) <br />
 [TG4 - Diagrama de Sequência InicialTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Sequência-Inicial) <br />
 [TG5 - Diagrama de Sequência DetalhadoTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Sequência-Detalhado) <br />
+[TG6 - Diagrama de Classe de ProjetoTarefa](https://github.com/RaphaelIniesta/CodeZillas/wiki/Diagrama-de-Classe-de-Projeto) <br >
